@@ -4,7 +4,7 @@
 Summary
 
 1. **Enumerations**:
-   - `Allergen`
+   - `[Allergen](https://github.com/coders-school/desktop-business-app/wiki/Allergen)`
    - `Sex.cpp`
    - `Specialization.cpp`
    - `Treatment.cpp`

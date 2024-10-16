@@ -1,4 +1,5 @@
-# Allergen enumeration shall consist of the following:
+# Definition
+### Allergen enumeration shall consist of the following:
 
 TODO fill up the list with most common allergens
 

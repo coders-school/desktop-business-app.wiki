@@ -4,7 +4,7 @@
 Summary
 
 1. **Enumerations**:
-   - `Allergen.cpp`
+   - `Allergen`
    - `Sex.cpp`
    - `Specialization.cpp`
    - `Treatment.cpp`

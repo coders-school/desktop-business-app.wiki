@@ -1,4 +1,4 @@
-1. Home - about project
+1. [Home - about project](https://github.com/coders-school/desktop-business-app/wiki)
 1. Modules
     * Clinic
     * [Common](https://github.com/coders-school/desktop-business-app/wiki/Common-Library)

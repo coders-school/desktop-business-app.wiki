@@ -1,1 +1,0 @@
-© 2024 coders-school All rights reserved.

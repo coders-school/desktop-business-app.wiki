@@ -7,5 +7,5 @@ The `desktop-business-app` project is a C++20 application structured with multip
 4. **Visits Library (`visits-lib`)**: Manages visit-related data.
 5. **Warehouse Library (`warehouse-lib`)**: Manages warehouse-related functionalities.
 6. **Serializer Library (`serializer-lib`)**: Provides serialization support.
-7. **Protobuf Library ([`protobuff`])**: Uses Protocol Buffers for data serialization.
+7. **Protobuf Library (`protobuff`)**: Uses Protocol Buffers for data serialization.
 8. **Tests**: Includes unit and integration tests using Google Test and Valgrind for memory checking.

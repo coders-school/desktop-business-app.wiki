@@ -5,17 +5,17 @@ Summary
 
 1. **Enumerations**:
    - [Allergen](https://github.com/coders-school/desktop-business-app/wiki/Allergen)
-   - `Sex.cpp`
-   - `Specialization.cpp`
-   - `Treatment.cpp`
-   - `TreatmentState.cpp`
+   - [Sex](https://github.com/coders-school/desktop-business-app/wiki/Sex)
+   - [Specialization](https://github.com/coders-school/desktop-business-app/wiki/Specialization)
+   - [Treatment](https://github.com/coders-school/desktop-business-app/wiki/Treatment)
+   - [TreatmentState](https://github.com/coders-school/desktop-business-app/wiki/TreatmentState)
 
 2. **Personal Data**:
-   - `PersonalData.cpp`
-   - `Pesel.cpp`
+   - [PersonalData](https://github.com/coders-school/desktop-business-app/wiki/PersonalData)
+   - [Pesel](https://github.com/coders-school/desktop-business-app/wiki/Pesel)
 
 3. **Validators**:
-   - `PeselValidator.cpp`
+   - [PeselValidator](https://github.com/coders-school/desktop-business-app/wiki/PeselValidator)
 
 4. **File Management**:
-   - `FileManager.cpp`
+   - [FileManager](https://github.com/coders-school/desktop-business-app/wiki/FileManager)

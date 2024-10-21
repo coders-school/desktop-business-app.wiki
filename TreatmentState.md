@@ -1,0 +1,1 @@
+### TreatmentState enumeration shall consist of the following:
